@@ -1,10 +1,8 @@
-# Unity Package Template
+# LightDI
 
 <img width="100%" alt="Stats" src="https://user-images.githubusercontent.com/9135028/198754538-4dd93fc6-7eb2-42ae-8ac6-d7361c39e6ef.gif"/>
 
-Unity Editor supports NPM packages. It is way more flexible solution in comparison with classic Plugin that Unity is using for years. NPM package supports versioning and dependencies. You may update / downgrade any package very easily. Also, Unity Editor has UPM (Unity Package Manager) that makes the process even simpler.
-
-This template repository is designed to be easily updated into a real Unity package. Please follow the instruction bellow, it will help you to go through the entire process of package creation, distribution and installing.
+LightDI is a Unity package. This repository started from the Unity Package Template and has been renamed and prepared with tests enabled.
 
 # Steps to make your package
 
@@ -14,41 +12,19 @@ This template repository is designed to be easily updated into a real Unity pack
 
 #### 2️⃣ Clone your new repository and open it in Unity Editor
 
-#### 3️⃣ Rename `Package`
+#### 3️⃣ Package Naming
 
-Your package should have unique identifier. It is called a `name` of the package. It support only limited symbols. There is a sample of the package name.
+The package identifiers and assembly definitions are renamed to LightDI.
 
-```text
-com.github.your_name.package
-```
-
-- 👉 Instead of the word `package` use a word or couple of words that explains the main purpose of the package.
-- 👉 The `name` should be unique in the world.
-
-###### Option 1: Use script to rename package (recommended)
-
-For MacOS
-
-```bash
-
-```
-
-For Windows
-
-```bash
-cd Commands
-.\package_rename.bat Username PackageName
-```
-
-###### Option 2: Manual package rename
-
-Follow the instruction - [manual package rename](https://github.com/IvanMurzak/Unity-Package-Template/blob/main/Docs/Manual-Package-Rename.md)
+- name: `com.github.letnaturebe.lightdi`
+- displayName: `LightDI`
+- asmdef names: `LightDI.Runtime`, `LightDI.Editor`, `LightDI.Tests`, `LightDI.Editor.Tests`
 
 
 #### 3️⃣ Customize `Assets/root/package.json`
 
 - 👉 **Update** `name`
-  > Sample: `com.github.your_name.package`
+  > Sample: `com.github.letnaturebe.lightdi`
   > Instead of the word `package` use a word or couple of words that explains the main purpose of the package.
   > The `name` should be unique in the world.
 
@@ -60,7 +36,7 @@ Follow the instruction - [manual package rename](https://github.com/IvanMurzak/U
   - `author` - author of the package and url to the author (could be GitHub profile),
   - `keywords` - array of keywords that describes the package.
 
-#### 4️⃣ Do you need Tests?
+#### 4️⃣ Tests
 
 <details>
   <summary><b>❌ NO</b></summary>
@@ -73,7 +49,7 @@ Follow the instruction - [manual package rename](https://github.com/IvanMurzak/U
 <details>
   <summary><b>✅ YES</b></summary>
 
-- 👉 Make sure you executed `package-rename` script from the step #2. If not, please follow [manual package rename](https://github.com/IvanMurzak/Unity-Package-Template/blob/main/Docs/Manual-Package-Rename.md) instructions
+- 👉 Tests are enabled and asmdefs are updated to LightDI names.
 
 - 👉 Add GitHub Secrets
   > At the GitHub repository, go to "Settings", then "Secrets and Variables", then "Actions", then click on "New repository secret"
@@ -120,8 +96,8 @@ Follow the instruction - [manual package rename](https://github.com/IvanMurzak/U
 
 ##### Final polishing
 
-- Update the `README.md` file (this file) with information about your package.
-- Copy the updated `README.md` to `Assets/root` as well.
+- Update this `README.md` with LightDI-specific docs as the package evolves.
+- This `README.md` is also copied to `Assets/root` for UPM visibility.
 
 > ⚠️ Everything outside of the `root` folder won't be added to your package. But still could be used for testing or showcasing your package at your repository.
 

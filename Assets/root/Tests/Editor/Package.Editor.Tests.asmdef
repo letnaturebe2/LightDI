@@ -1,10 +1,9 @@
 {
-    "name": "Package.Editor.Tests",
+    "name": "LightDI.Editor.Tests",
     "references": [
         "UnityEngine.TestRunner",
         "UnityEditor.TestRunner",
-        "Package.Runtime",
-        "Package.Editor"
+        "LightDI.Runtime"
     ],
     "includePlatforms": [
         "Editor"

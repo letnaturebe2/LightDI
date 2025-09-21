@@ -1,8 +1,8 @@
 {
-    "name": "Package.Tests",
+    "name": "LightDI.Tests",
     "references": [
         "UnityEngine.TestRunner",
-        "Package.Runtime"
+        "LightDI.Runtime"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],
